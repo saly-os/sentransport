@@ -1,6 +1,7 @@
 .App {
   font-family: Arial, sans-serif;
   min-height: 100vh;
+  background-color: #f5f6fa;
   display: flex;
   flex-direction: column;
 }
@@ -9,30 +10,13 @@
   padding: 20px;
   max-width: 800px;
   margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
   flex: 1;
 }
 
-.stats {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  margin-top: 30px;
-  flex-wrap: wrap;
-}
-
-.statistique {
-  background-color: #f4f4f4;
-  border-radius: 8px;
-  padding: 20px;
-  text-align: center;
-  min-width: 180px;
-}
-
-.statistique h2 {
-  margin: 0 0 10px;
-  color: #0a6e31;
-}
-
-.statistique p {
-  margin: 0;
+@media (max-width: 600px) {
+  .contenu {
+    padding: 12px;
+  }
 }
